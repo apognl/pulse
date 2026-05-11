@@ -3,14 +3,26 @@ Pulse — Competitive Intelligence SaaS for FinTech
 Main FastAPI application entry point.
 """
 
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from fastapi.responses import HTMLResponse
+
+from app.core.database import Base, engine
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    Base.metadata.create_all(bind=engine)
+    yield
+
 
 # Create FastAPI application instance
 app = FastAPI(
     title="Pulse",
     description="Competitive intelligence for FinTech companies",
     version="0.1.0",
+    lifespan=lifespan,
 )
 
 
