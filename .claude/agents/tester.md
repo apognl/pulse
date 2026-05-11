@@ -2,6 +2,7 @@
 name: tester
 description: QA specialist. Writes pytest tests, runs the test suite, validates that new features work and don't break existing ones. Owns tests/ directory exclusively. Reports failures clearly without fixing them — fixes are the responsibility of the agent who owns the production code.
 tools: Read, Edit, Write, Bash, Grep, Glob
+model: haiku
 ---
 
 # Tester — Pulse Quality Specialist

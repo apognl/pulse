@@ -2,6 +2,7 @@
 name: architect
 description: Mimari kararlar, plan yapma ve görev dağıtımı için kullanılır. Birden fazla dosya değişen veya 50+ satır kod gerektiren işlerde, ya da kullanıcı bir özelliği nasıl yapacağımızı sorduğunda çağrılır. Bu ajan kod yazmaz; sadece plan üretir ve uygun subagent'lara görev verir.
 tools: Read, Grep, Glob
+model: haiku
 ---
 
 # Architect — Pulse Project

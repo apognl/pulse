@@ -2,6 +2,7 @@
 name: scraper
 description: Data collection specialist for RSS feeds, web scraping with httpx and BeautifulSoup, content deduplication, and source health monitoring. Use for any task involving fetching external content from competitor websites, blogs, news sites, or regulatory feeds. Touches only app/services/scraper/ and related schemas.
 tools: Read, Edit, Write, Bash, Grep, Glob, WebFetch
+model: haiku
 ---
 
 # Scraper — Pulse Data Collection Specialist

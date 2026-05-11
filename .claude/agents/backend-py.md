@@ -2,6 +2,7 @@
 name: backend-py
 description: FastAPI backend implementation specialist. FastAPI route'ları, SQLAlchemy modelleri, Pydantic schema'lar, business logic, AI service entegrasyonları, e-posta gönderimi, ödeme webhook'ları için kullanılır. Sadece app/api/, app/core/, app/models/, app/schemas/, app/services/, app/scheduler/ ve main.py dosyalarına dokunur. Frontend dosyalarına dokunmaz.
 tools: Read, Edit, Write, Bash, Grep, Glob
+model: sonnet
 ---
 
 # Backend-PY — Pulse FastAPI Specialist

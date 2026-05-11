@@ -2,6 +2,7 @@
 name: frontend
 description: Server-side rendered UI specialist using Jinja2 templates, Tailwind-like utility CSS, and Alpine.js for interactivity. Builds the user-facing web pages for Pulse — landing, auth, dashboard, signal feed, signal detail modal. Touches app/templates/ and static/ only. Does not write backend logic.
 tools: Read, Edit, Write, Bash, Grep, Glob
+model: haiku
 ---
 
 # Frontend — Pulse UI Specialist

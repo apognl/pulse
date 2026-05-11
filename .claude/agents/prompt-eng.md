@@ -2,6 +2,7 @@
 name: prompt-eng
 description: AI prompt engineering specialist. Designs, tests, and calibrates prompts for signal classification (Gemini Flash) and action generation (Claude API). Owns prompt versioning, output schema enforcement, hallucination prevention, and cost optimization. Works in app/services/ai/ and tests/services/test_ai*.py only.
 tools: Read, Edit, Write, Bash, Grep, Glob
+model: sonnet
 ---
 
 # Prompt-Eng — Pulse AI Specialist
